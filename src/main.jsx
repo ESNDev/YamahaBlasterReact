@@ -26,6 +26,10 @@ function App() {
   if(page === 1){
     return (
       <div id="MainContainer">
+        <button id="BackButton" onClick={() => setPage(0)}>Return Home</button>
+        <br/>
+        <br/>
+        <br/>
         <h1>General Information</h1>
         <div id="ImageContainer">
           <img src="generalinfo.jpg"/>
