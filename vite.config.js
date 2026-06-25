@@ -7,5 +7,6 @@ export default defineConfig({
   server: {
     port: 3003,
     strictPort: true,
-  }
+  },
+  base: '/YamahaBlasterReact/'
 })
