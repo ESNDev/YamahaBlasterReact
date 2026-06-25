@@ -36,7 +36,7 @@ html{
   background-color: #b0b0b0;
 }
 
-#ImageContainer{
+#ImageContainer img{
   width: 100%;
   height: auto;
   margin: 0;
